@@ -29,9 +29,11 @@ Thumbs.db
 *.tar.gz
 *.rar
 
-# application.properties file
-src/main/resources/application.properties
 
 # JVM crash logs
 hs_err_pid*
 replay_pid*
+
+# Practice & Documentation generator scripts
+generate_*.py
+src/main/resources/static/evaluation.html

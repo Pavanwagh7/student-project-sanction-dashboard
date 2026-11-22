@@ -1,0 +1,29 @@
+# Build and binary artifacts
+target/
+*.jar
+*.war
+
+# IDE and Editor configs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Git metadata
+.git/
+.gitignore
+.gitattributes
+
+# Uploaded test files (synopsis PDFs)
+uploads/
+
+# OS specific files
+Thumbs.db
+.DS_Store
+
+# Documentation scripts
+generate_*.py
+HELP.md
+README.md
